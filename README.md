@@ -33,10 +33,10 @@ The site is an educational student project. Republic Act No. 9003 and its implem
 
 ## Group information
 
-Group 0
-- James Alicante — Project Leader & Requirements Analyst
+Group 00
+- Kean Bravo — Project Leader & Requirements Analyst
 - Adrian Cadeliña — HTML & Content Developer
-- Kean Bravo — CSS & UI/UX Developer
+- James Alicante — CSS & UI/UX Developer
 - Adrian Cadeliña — Responsive & Accessibility Developer
 - Prince Cabual — Testing & Documentation Lead
 
