@@ -46,7 +46,7 @@ Group 00
 * RA 9003 Implementing Rules and Regulations, NSWMC / EMB: https://nswmc.emb.gov.ph/wp-content/uploads/2025/04/RA-9003-IRR.pdf
 * DENR E-Library, Handbook on RA 9003 and its IRR: https://faspselib.denr.gov.ph/Materials/Detail/66452379-bf37-4bf6-9682-e4b981aebfa5
 
-**This projected is assisted by AI tools**
+**This project is assisted by AI tools**
 
 Live Website Link:
 https://gavincadelina.github.io/EcoSort_Project/
